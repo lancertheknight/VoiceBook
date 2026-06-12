@@ -1,0 +1,8 @@
+TTS                  # Coqui XTTS v2 — local voice cloning
+ebooklib             # EPUB parsing
+lxml                 # HTML parser backend for BeautifulSoup
+beautifulsoup4       # HTML tag stripping from EPUB content
+pdfplumber           # PDF text extraction
+pydub                # Audio concatenation and MP3 export
+nltk                 # Sentence tokenization (punkt model)
+elevenlabs           # Optional: ElevenLabs API fallback
